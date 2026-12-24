@@ -1,0 +1,16 @@
+{
+  "pages_per_keyword": 2,
+  "concurrency": 2,
+  "search_page_delay_seconds": 2.5,
+  "favorite_delay_seconds": 1.5,
+  "preferred_title_keywords": [
+    "百万级录音棚",
+    "4K60FPS",
+    "Hi-Res",
+    "官方"
+  ],
+  "auto_create_folder": false,
+  "browser_profile_dir": ".browser_profile",
+  "browser_channel": "auto",
+  "default_playlist_url": ""
+}

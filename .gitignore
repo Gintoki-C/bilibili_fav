@@ -1,0 +1,8 @@
+.venv/
+.browser_profile/
+__pycache__/
+*.pyc
+results/
+*.log
+.DS_Store
+Thumbs.db
